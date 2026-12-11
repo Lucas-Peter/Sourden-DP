@@ -4954,7 +4954,7 @@ export const images = {
   fashionBags06: {
     file: 'fashion-bags-06.webp', width: 1000, height: 1250, ratio: '4:5',
     label: 'FASHION BAGS 06',
-    alt: 'Multiple Fashion bags to choose from',
+    alt: 'Multiple bags to choose from.',
     role: /** @type {ImageRole} */ ('product'),
     placeholder: false,
     artDirection: 'One product photo from the Fashion Bags category, subject complete and centred. Provided by the owner (self-uploaded). Not AI-generated.',

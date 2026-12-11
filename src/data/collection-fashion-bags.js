@@ -82,12 +82,12 @@ export const fashionBags = {
     {
       id: 'fashion-bags-06',
       code: 'FB-006',
-      name: 'Balenciaga Bag 748598',
+      name: 'Balenciaga Bag 74859',
       imageKey: 'fashionBags06',
-      shortDescription: 'Multiple bags to choose frome',
-      altText: 'Multiple Fashion bags to choose from',
+      shortDescription: 'Multiple bags to choose from.',
+      altText: 'Multiple bags to choose from.',
       sortOrder: 6,
-    },,
+    },
   ],
 
   cta: { label: "Request More Styles", href: primaryCta.href },
