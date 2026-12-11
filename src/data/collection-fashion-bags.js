@@ -69,7 +69,25 @@ export const fashionBags = {
       "shortDescription": "A caramel suede tote bag with smooth leather handles and gold-tone hardware.",
       "altText": "A caramel suede tote bag.",
       "sortOrder": 4
-    }
+    },
+    {
+      id: 'fashion-bags-05',
+      code: 'FB-005',
+      name: 'Premium Canvas Tote Bag',
+      imageKey: 'fashionBags05',
+      shortDescription: 'A roomy canvas tote with black leather shoulder straps and a slouchy silhouette.',
+      altText: 'A premium canvas tote bag with black leather straps.',
+      sortOrder: 5,
+    },
+    {
+      id: 'fashion-bags-06',
+      code: 'FB-006',
+      name: 'Balenciaga Bag 748598',
+      imageKey: 'fashionBags06',
+      shortDescription: 'Multiple bags to choose frome',
+      altText: 'Multiple Fashion bags to choose from',
+      sortOrder: 6,
+    },,
   ],
 
   cta: { label: "Request More Styles", href: primaryCta.href },
