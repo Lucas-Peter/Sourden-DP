@@ -4910,6 +4910,40 @@ export const images = {
     artDirection: 'One product photo from the Hair Extensions for Women category, subject complete and centred. Provided by the owner (self-uploaded). Not AI-generated.',
   },
 
+  /* Fashion Bags product slots (added by add-collection.mjs) */
+  fashionBags01: {
+    file: 'fashion-bags-01.webp', width: 1000, height: 1250, ratio: '4:5',
+    label: 'FASHION BAGS 01',
+    alt: "A black nylon shoulder bag.",
+    role: /** @type {ImageRole} */ ('product'),
+    placeholder: false,
+    artDirection: 'One product photo from the Fashion Bags category, subject complete and centred. Provided by the owner (self-uploaded). Not AI-generated.',
+  },
+  fashionBags02: {
+    file: 'fashion-bags-02.webp', width: 1000, height: 1250, ratio: '4:5',
+    label: 'FASHION BAGS 02',
+    alt: "A canvas tote bag with a check pattern.",
+    role: /** @type {ImageRole} */ ('product'),
+    placeholder: false,
+    artDirection: 'One product photo from the Fashion Bags category, subject complete and centred. Provided by the owner (self-uploaded). Not AI-generated.',
+  },
+  fashionBags03: {
+    file: 'fashion-bags-03.webp', width: 1000, height: 1250, ratio: '4:5',
+    label: 'FASHION BAGS 03',
+    alt: "A canvas duffel bag with leather trim.",
+    role: /** @type {ImageRole} */ ('product'),
+    placeholder: false,
+    artDirection: 'One product photo from the Fashion Bags category, subject complete and centred. Provided by the owner (self-uploaded). Not AI-generated.',
+  },
+  fashionBags04: {
+    file: 'fashion-bags-04.webp', width: 1000, height: 1250, ratio: '4:5',
+    label: 'FASHION BAGS 04',
+    alt: "A caramel suede tote bag.",
+    role: /** @type {ImageRole} */ ('product'),
+    placeholder: false,
+    artDirection: 'One product photo from the Fashion Bags category, subject complete and centred. Provided by the owner (self-uploaded). Not AI-generated.',
+  },
+
   /* -------------------------------------------------------------- social -- */
   ogDefault: {
     file: 'og-default.png',

@@ -72,6 +72,7 @@
  */
 
 import { soccerJerseys } from './collection-soccer-jerseys.js';
+import { fashionBags } from './collection-fashion-bags.js';
 import { hairExtensionsForWomen } from './collection-hair-extensions-for-women.js';
 import { hairSystemsForMen } from './collection-hair-systems-for-men.js';
 import { basketballJerseys } from './collection-basketball-jerseys.js';
@@ -93,6 +94,7 @@ import { industries } from './industries.js';
 /** @type {Record<string, typeof soccerJerseys>} */
 export const collectionPages = {
   'soccer-jerseys': soccerJerseys,
+  'fashion-bags': fashionBags,
   'basketball-jerseys': basketballJerseys,
   'sport-shoes': sportShoes,
   'glasses': glasses,
